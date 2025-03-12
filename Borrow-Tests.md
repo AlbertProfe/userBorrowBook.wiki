@@ -17,6 +17,7 @@ This SQL query will:
 
 ![2025-03-12_13-50](https://github.com/user-attachments/assets/e74d3c79-5ebd-484c-bedc-0cff9d4f4009)
 
+![2025-03-12_13-59](https://github.com/user-attachments/assets/2ce9d129-0daf-46aa-a85e-963680eabad7)
 
 be careful, this test will fail:
 
@@ -25,3 +26,13 @@ org.opentest4j.AssertionFailedError: Should find 2 returned borrows for user U00
 Expected :2
 Actual   :3
 ```
+But when search for `is_returned = TRUE`the search has no new records:
+
+```SQL
+SELECT *
+FROM borrow
+WHERE user_id = 'U001' AND is_returned = FALSE;
+
+```
+
+![2025-03-12_14-00](https://github.com/user-attachments/assets/18d19d03-97d1-483a-9576-6e14e6604dd1)
