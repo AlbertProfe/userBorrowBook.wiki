@@ -1,0 +1,38 @@
+# H2 Local execution as Server
+
+## Execution arguments
+
+Command: `java -cp h2-2.2.224.jar org.h2.tools.Server -tcp -tcpAllowOthers -baseDir home/albert/MyProjects/DataBase/userBorrowBook`
+
+**What it does?**
+
+This explicitly runs the org.h2.tools.Server class from the H2 JAR using the classpath (-cp), starting an H2 TCP server.
+
+Behavior:
+
+- tcp: Starts the TCP server (default port 9092).
+- tcpAllowOthers: Allows external processes (e.g., your Spring Boot app or tests) to connect to the server.
+- baseDir /home/albert/MyProjects/DataBase/userBorrowBook: Sets the base directory for database files, so your database (userBorrowBook-joinentity-unidirectional.db) will be accessed/created in this directory.
+- Does not start the web server or open the H2 console unless you add -web or -webAllowOthers.
+- Use Case: Ideal for running an H2 server and a Spring Boot application or tests can connect to programmatically via JDBC (e.g., jdbc:h2:tcp://localhost:9092:...).
+- Version: Uses H2 version 2.2.224 (older than the first command’s version).
+
+
+
+| **Aspect**               | **java -jar h2-2.3.232.jar**                          | **java -cp h2-2.2.224.jar org.h2.tools.Server -tcp -tcpAllowOthers -baseDir ...**                     |
+|--------------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| **Execution Method**     | Runs JAR as executable (default entry point)         | Runs specific `Server` class via classpath                                                  |
+| **Default Server**       | Web server (port 8082)                               | TCP server (port 9092)                                                                      |
+| **Web Console**          | Yes, opens browser at `http://localhost:8082`        | No, unless `-web` is added                                                                  |
+| **TCP Server**           | No, unless `-tcp` is added                           | Yes, enabled by `-tcp`                                                                      |
+| **Base Directory**       | Not specified (defaults to current dir)              | Explicitly set to `/home/albert/MyProjects/DataBase/userBorrowBook`                         |
+| **Version**              | 2.3.232 (newer)                                      | 2.2.224 (older)                                                                             |
+| **Use Case**             | Interactive DB management                            | Programmatic DB access (e.g., Spring Boot)                                                  |
+| **Recommendation for Your Use Case** | Less suitable for Spring Boot testing due to lack of TCP by default | Preferred for your Spring Boot test with TCP and explicit base directory control |
+
+## -baseDir is necessary?
+
+No, but ... you must use relative path. Why? I do not know, yet.
+
+`spring.datasource.url=jdbc:h2:tcp://127.0.1.1:9092/~/MyProjects/DataBase/userBorrowBook/userBorrowBook-joinentity-unidirectional.db
+`
