@@ -15,6 +15,21 @@ This SQL query will:
 - WHERE user_id = 'U001': Filter the results to include only rows where the user_id column is equal to 'U001'.
 - AND is_returned = FALSE: Further filter the results to include only rows where the is_returned column is equal to FALSE.
 
+```sql
+SELECT *
+FROM borrow
+WHERE user_id = 'U001' AND is_returned = FALSE AND points = 0;
+
+SELECT *
+FROM borrow
+WHERE user_id = 'U001' AND is_returned = FALSE AND points != 0;
+
+
+
+
+
+```
+
 ![2025-03-12_13-50](https://github.com/user-attachments/assets/e74d3c79-5ebd-484c-bedc-0cff9d4f4009)
 
 ![2025-03-12_13-59](https://github.com/user-attachments/assets/2ce9d129-0daf-46aa-a85e-963680eabad7)
