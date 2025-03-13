@@ -49,3 +49,6 @@ So, application.properties must point to his direction:
 
 `application.properties` : 
 [src/main/resources/application.properties](https://github.com/AlbertProfe/userBorrowBook/blob/4c8c0017c50ddb1b218c5307826681c6859b45b3/src/main/resources/application.properties)
+
+![2025-03-13_17-45](https://github.com/user-attachments/assets/6b23d418-d177-427a-ba01-255021c8ec62)
+
