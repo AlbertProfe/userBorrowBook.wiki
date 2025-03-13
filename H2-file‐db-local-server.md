@@ -46,3 +46,4 @@ So, application.properties must point to his direction:
 
 `spring.datasource.url=jdbc:h2:tcp://127.0.1.1:9092/~/MyProjects/DataBase/userBorrowBook/userBorrowBook-joinentity-unidirectional.db
 `
+[src/main/resources/application.properties](https://github.com/AlbertProfe/userBorrowBook/blob/4c8c0017c50ddb1b218c5307826681c6859b45b3/src/main/resources/application.properties)
