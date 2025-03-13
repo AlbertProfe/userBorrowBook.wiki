@@ -24,9 +24,9 @@ SELECT *
 FROM borrow
 WHERE user_id = 'U001' AND is_returned = FALSE AND points != 0;
 
-
-
-
+SELECT *
+FROM borrow
+WHERE user_id LIKE 'U00%' AND is_returned = FALSE;
 
 ```
 
