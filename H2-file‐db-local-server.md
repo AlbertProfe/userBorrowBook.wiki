@@ -32,7 +32,17 @@ Behavior:
 
 ## -baseDir is necessary?
 
+-baseDir is necessary?
 No, but ... you must use relative path. Why? I do not know, yet.
+
+When you execute the H2 created instance publish:
+
+```bash
+TCP server running at tcp://127.0.1.1:9092 (others can connect)
+Web Console server running at http://127.0.1.1:8082 (others can connect)
+```
+
+So, application.properties must point to his direction:
 
 `spring.datasource.url=jdbc:h2:tcp://127.0.1.1:9092/~/MyProjects/DataBase/userBorrowBook/userBorrowBook-joinentity-unidirectional.db
 `
