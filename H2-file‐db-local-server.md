@@ -65,5 +65,5 @@ So, application.properties must point to his direction:
 Be careful with this tricky pitfalls:
 
 - Ip: `127.0.1.1:9092`
-- User relative paths not absolute
+- Do no use absolute paths but **relative paths **
 - Do not use -baseDir
