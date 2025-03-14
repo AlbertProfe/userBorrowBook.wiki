@@ -4,7 +4,7 @@
 
 For each query created, write a JUnit test using an H2 in-memory database.  
 1. Annotate test class with `SpringBootTest` or `@DataJpaTest`  
-2. Seed test data in `@BeforeEach` using your repositories or use a `data.sql` with `apliaction.properties`  
+2. Seed test data in `@BeforeEach` using your repositories or use a `data.sql` with `aplication.properties`  
 3. Verify:  
    - Query returns correct results for matching criteria  
    - Returns empty/null for non-matching inputs  
