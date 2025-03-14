@@ -108,7 +108,7 @@ nativeQuery = true) long countByPublicationYear(@Param("year") int year);
 10. **Expert**: Find users born between two dates using native SQL
 
 ```java
-`@Query(value = "SELECT * FROM user_app WHERE dob BETWEEN :start AND :end",         
+@Query(value = "SELECT * FROM user_app WHERE dob BETWEEN :start AND :end",         
 nativeQuery = true) List<UserApp> findUsersBornBetween(@Param("start") LocalDate start,                                   @Param("end") LocalDate end);
 ```
 
@@ -169,11 +169,13 @@ long countByUserAndIsReturned(UserApp user, boolean isReturned);
 9. **Medium**: Calculate total points for a user using SQL
 
 ```java
-@Query(value = "SELECT SUM(points) FROM borrow WHERE user_id = :userId",         nativeQuery = true) Integer sumPointsByUser(@Param("userId") String userId);
+@Query(value = "SELECT SUM(points) FROM borrow WHERE user_id = :userId", nativeQuery = true)
+Integer sumPointsByUser(@Param("userId") String userId);
 ```
 
 10. **Expert**: Find borrows with associated book and user details (join)
 
 ```java
-@Query(value = """     SELECT b.*, bk.title, u.user_app_name    FROM borrow b    JOIN book bk ON b.book_id = bk.id    JOIN user_app u ON b.user_id = u.id    WHERE b.return_date < CURRENT_DATE""",       nativeQuery = true) List<Object[]> findOverdueBorrowsWithDetails();
+@Query(value = """ SELECT b.*, bk.title, u.user_app_name FROM borrow b JOIN book bk ON b.book_id = bk.id JOIN user_app u ON b.user_id = u.id WHERE b.return_date < CURRENT_DATE""", nativeQuery = true) 
+List<Object[]> findOverdueBorrowsWithDetails();
 ```
