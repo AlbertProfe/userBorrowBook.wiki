@@ -44,7 +44,9 @@ Include edge cases (empty results, case sensitivity). Use `@Sql` for complex dat
 
 - Result projection with `Object[]`
 
-## Derived Queries
+## Book Exercises 📚⇄🧑
+
+### Derived Queries
 
 1. **Easy**: Find all available books by a specific author
 
@@ -94,7 +96,7 @@ List<UserApp> findByUserAppNameContainingOrEmailContaining(String namePart, Stri
 List<Book> findByIsbnOrTitleContainingOrderByPublicationDateDesc(String isbn, String titlePart);
 ```
 
-## **Native Queries**
+### **Native Queries**
 
 9. **Medium**: Count books by publication year using native SQL
 
@@ -112,7 +114,7 @@ nativeQuery = true) List<UserApp> findUsersBornBetween(@Param("start") LocalDate
 
 ## **Borrow Exercises** 📖⇄🧑
 
-## **Derived Queries**
+### **Derived Queries**
 
 1. **Easy**: Find active borrows for a user (not returned)
 
@@ -162,7 +164,7 @@ List<Borrow> findByBook_AuthorContaining(String authorPart);
 long countByUserAndIsReturned(UserApp user, boolean isReturned);
 ```
 
-## Native Queries
+### Native Queries
 
 9. **Medium**: Calculate total points for a user using SQL
 
