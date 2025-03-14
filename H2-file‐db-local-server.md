@@ -62,3 +62,8 @@ So, application.properties must point to his direction:
 ![2025-03-14_13-11](https://github.com/user-attachments/assets/bcac8721-0bc2-401c-9348-33c42e538f4b)
 ![2025-03-14_13-11_1](https://github.com/user-attachments/assets/b8961c4a-e954-4cc2-a2ea-1ddccdf2f654)
 
+Be careful with this tricky pitfalls:
+
+- Ip: `127.0.1.1:9092`
+- User relative paths not absolute
+- Do not use -baseDir
