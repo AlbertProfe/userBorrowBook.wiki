@@ -52,6 +52,10 @@ So, application.properties must point to his direction:
 
 ![2025-03-13_17-45](https://github.com/user-attachments/assets/6b23d418-d177-427a-ba01-255021c8ec62)
 
+## Download H2 Jar
+
+[Platform-Independent Zip](https://github.com/h2database/h2database/releases/download/version-2.3.232/h2-2024-08-11.zip) (SHA1 checksum: 3723f1c0cd4eae43780c7302bbbc8064a547a11e)
+
 ## Mono and Multi Connection
 
 ![2025-03-14_13-02](https://github.com/user-attachments/assets/6bf474c8-bfa9-48fd-adbf-938deb6c2fa3)
