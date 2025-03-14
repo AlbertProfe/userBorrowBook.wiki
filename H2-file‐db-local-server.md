@@ -13,11 +13,13 @@ Behavior:
 - `tcp`: Starts the **TCP server** (default port 9092).
 - `tcpAllowOthers`: Allows **external processes** (e.g., your Spring Boot app or tests) to connect to the server.
 - `baseDir` `/home/albert/MyProjects/DataBase/userBorrowBook`: Sets the **base directory** for database files, so your database (userBorrowBook-joinentity-unidirectional.db) will be accessed/created in this directory.
-- Does not start the web server or open the H2 console unless you add -web or -webAllowOthers.
-- Use Case: Ideal for running an H2 server and a Spring Boot application or tests can connect to programmatically via JDBC (e.g., jdbc:h2:tcp://localhost:9092:...).
-- Version: Uses H2 version 2.2.224 (older than the first command’s version).
 - `-cp` h2-1.4.198.jar: This sets the **classpath** (-cp) to include the H2 database JAR file. It tells Java where to find the necessary classes.
 - org.h2.tools.**Server**: This is the main class of the H2 database `server` that will be executed.
+- Does not start the web server or open the H2 console unless you add -web or `-webAllowOthers`.
+- `Use Case`: Ideal for running an H2 server and a Spring Boot application or tests can connect to programmatically via JDBC (e.g., jdbc:h2:tcp://localhost:9092:...).
+- `Version`: Uses H2 version 2.2.224 (older than the first command’s version).
+
+
 
 
 
