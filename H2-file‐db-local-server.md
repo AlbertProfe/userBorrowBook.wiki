@@ -52,3 +52,9 @@ So, application.properties must point to his direction:
 
 ![2025-03-13_17-45](https://github.com/user-attachments/assets/6b23d418-d177-427a-ba01-255021c8ec62)
 
+## Mono and Multi Connection
+
+![2025-03-14_13-02](https://github.com/user-attachments/assets/6bf474c8-bfa9-48fd-adbf-938deb6c2fa3)
+![2025-03-14_13-11](https://github.com/user-attachments/assets/bcac8721-0bc2-401c-9348-33c42e538f4b)
+![2025-03-14_13-11_1](https://github.com/user-attachments/assets/b8961c4a-e954-4cc2-a2ea-1ddccdf2f654)
+
