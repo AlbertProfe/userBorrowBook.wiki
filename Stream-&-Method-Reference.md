@@ -9,6 +9,9 @@ Streams operate in three phases:
 2. **Intermediate Operations**: These operations (e.g., `filter`, `map`, `sorted`) transform the stream into another stream. They are lazy, meaning they do not execute until a terminal operation is invoked.
 3. **Terminal Operations**: These operations (e.g., `findFirst`, `collect`, `count`) produce a result or side effect and mark the end of the stream pipeline. After this, the stream cannot be reused.
 
+![stream](https://github.com/user-attachments/assets/eef52cda-c6c5-490e-9826-e75f831b2152)
+
+
 Streams can be sequential or parallel. Sequential streams process elements one at a time, while parallel streams split the workload across multiple threads for better performance.
 
 In the given example:
