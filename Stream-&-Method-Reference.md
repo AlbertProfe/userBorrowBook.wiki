@@ -66,7 +66,9 @@ This approach improves code readability and reduces boilerplate compared to trad
 
 ## Method Reference
 
-Method Reference in Java is a concise way to refer to methods or constructors without invoking them[[1](https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html)][[2](https://codingnomads.com/java-method-reference-examples)]. It's a shorthand notation for lambda expressions, using the `::` operator[[4](https://howtodoinjava.com/java8/lambda-method-references-example/)]. There are four types of method references:
+Method Reference in Java is a concise way to refer to methods or constructors without invoking them.
+
+It's a shorthand notation for lambda expressions, using the `::` operator. There are four types of method references:
 
 1. Static method reference: `ClassName::staticMethod`
 2. Instance method reference of a particular object: `instance::instanceMethod`
