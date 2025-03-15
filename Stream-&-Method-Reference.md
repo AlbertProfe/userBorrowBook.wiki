@@ -83,3 +83,4 @@ Method references improve code readability and reduce verbosity. They can be use
 
 This feature, introduced in Java 8, brings a touch of functional programming to Java, making code more expressive and easier to maintain.
 
+image from [vecteezy](https://www.vecteezy.com/vector-art/4578887-packaging-closing-machine)
