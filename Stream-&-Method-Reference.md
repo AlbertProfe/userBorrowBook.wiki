@@ -60,7 +60,8 @@ List actualBookIds = foundBooks.stream()
 
 The final result is a list of book IDs (`List`), where each ID corresponds to the result of calling `getId()` on the original `Book` objects.
 
-### How Streams Work Here:
+### How Streams Work Here
+
 - **Declarative Style**: Instead of explicitly iterating over the books and extracting IDs, streams allow you to describe "what" you want to do.
 - **Pipeline**: The operations (`map`, `collect`) are chained together to form a processing pipeline.
 - **Efficiency**: Intermediate operations like `map` are lazy and only execute when the terminal operation (`collect`) is called. 
